@@ -3,6 +3,23 @@
 - 🎓 **MSc Quantitative Finance student at Kiel University, specializing in Computational Finance, Econometrics, Statistical Inference, Portfolio Analysis, and Risk Management.**
 - 📊 **Strong foundation in Actuarial Science (CS1 – Actuarial Statistics, CM1 – Actuarial Mathematics, CB2 – Business Economics).**
 - 💻 **Passionate about Financial Modeling, Risk Management, and Algorithmic Trading, with hands-on projects in Python including GARCH models, portfolio optimization, and real-time market analysis.**
+  
+---
+
+### 📫 Connect with me
+
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-sapkota-204718163/)
+- [![Email](https://img.shields.io/badge/Email-red?logo=gmail&logoColor=white)](prateeksapkota169@gmail.com)
+
+---
+
+## 📚 Currently Learning
+- 🧮 Stochastic Calculus & Derivatives Pricing  
+- 🤖 Machine Learning Applications in Finance
+- 📉 Advanced Time Series (ARCH/GARCH, EGARCH, Stochastic Volatility)  
+- 🏦 Risk Management and Value-at-Risk (VaR) Models  
+
+---
 
 ### 💻 Tools & Technologies
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
@@ -25,19 +42,21 @@
 
 ---
 
-## 📚 Currently Learning
-- 📉 Advanced Time Series (ARCH/GARCH, EGARCH, Stochastic Volatility)  
-- 🧮 Stochastic Calculus & Derivatives Pricing  
-- 🤖 Machine Learning Applications in Finance  
-- 🏦 Risk Management and Value-at-Risk (VaR) Models  
+## 🔥 Featured Projects
+- [📈 GARCH Model for Volatility Forecasting](https://github.com/sapkotaprateek2056-hue/Volatility-Forecasting)
+- [⚡ Option Pricing Toolkit](https://github.com/sapkotaprateek2056-hue/Adventure-Works-)
+- [💹 Chocolate Sales Interactive Dashboard Using Excel](https://github.com/sapkotaprateek2056-hue/Chocolate-Sales-Dashboard)  
+- [💹 Adventure Works Interactive Dashboard Using Power BI](https://github.com/sapkotaprateek2056-hue/Adventure-Works-)  
 
 ---
 
 ### 🏦 Industry Interests
 
-- Banking and Insurance
-- Model Validation 
-- Asset Management
+- **Banking & Insurance** – Capital modeling, solvency analysis, and regulatory compliance (Basel III/IV, Solvency II).
+- **Quantitative Research** – Applying econometrics, stochastic calculus, and computational methods to uncover market insights.
+- **Data-Driven Financial Analysis** – Leveraging big data, machine learning, and AI in financial forecasting and decision-making.
+- **Risk Management** – Market risk, credit risk, liquidity risk, and model validation using advanced quantitative techniques.
+- **Derivatives & Structured Products** – Pricing, hedging, and risk assessment of complex derivatives.
 
 ---
 
@@ -47,20 +66,5 @@ I enjoy tackling complex financial challenges with a logical and analytical mind
 
 ---
 
-## 🔥 Featured Projects
-- [📈 GARCH Model for Volatility Forecasting](https://github.com/sapkotaprateek2056-hue/Volatility-Forecasting)
-- [⚡ Option Pricing Toolkit](https://github.com/sapkotaprateek2056-hue/Adventure-Works-)
-- [💹 Chocolate Sales Interactive Dashboard Using Excel](https://github.com/sapkotaprateek2056-hue/Chocolate-Sales-Dashboard)  
-- [💹 Adventure Works Interactive Dashboard Using Power BI](https://github.com/sapkotaprateek2056-hue/Adventure-Works-)  
-
-*Feel free to reach out for networking, collaboration, or to discuss opportunities in quantitative finance, risk management, or financial modeling!*
-
----
-
-### 📫 Connect with me
-
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pratik-sapkota-204718163/)
-- [![Email](https://img.shields.io/badge/Email-red?logo=gmail&logoColor=white)](prateeksapkota169@gmail.com)
-
----
 ✨ *“Quantitative finance is about turning uncertainty into opportunity.”*  
+*Feel free to reach out for networking, collaboration, or to discuss opportunities in quantitative finance, risk management, or financial modeling!*
